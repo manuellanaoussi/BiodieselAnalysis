@@ -48,6 +48,16 @@ The analytical workflow included:
 7. Predictive modeling using Random Forest
 8. Scenario analysis
 
+## Data Visualization
+
+### Biodiesel vs. Conventional Diesel Price Trends
+
+![Biodiesel and diesel price trends](biodiesel_event_plot.png)
+
+*Figure 1. Historical biodiesel and conventional diesel
+prices, highlighting major economic, geopolitical,
+and policy events associated with market fluctuations.*
+
 ## Key Findings
 
 | Metric | Reported Result |
